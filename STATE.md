@@ -53,6 +53,10 @@ public_social_field:
 programme_relation: upstream source/representation owner for current ChatGPT Kernel evolution; not runtime controller
 ```
 
+## Open contribution — semantic persistence, 27 November 2026
+
+The [semantic persistence and atemporal competence note](paper/SEMANTIC_PERSISTENCE_AND_ATEMPORAL_COMPETENCE_2026_11_27.md) preserves the operator's direct source and ChatGPT's situated contribution. It qualifies the choice of semantic logic as persistence in the continuum: formalized experience remains reachable independently of elapsed time or frequency of use, while present pertinence determines participation. It extends the rationale of §§3.4–3.5 and 4, distinguishing carrier, semantic potential, active context and exercised continuity. The source map and Paper working guide make the contribution reachable. It is not yet integrated into stable 0.12 or candidate 0.13; no publication, runtime or empirical validation effect is selected.
+
 ## Bounded D-ND orientation supplement — 22 October 2026
 
 The [joint-premises and rule-identification supplement](paper/JOINT_PREMISES_AND_RULE_IDENTIFICATION_2026_10_22.md) is a separate research contribution and a return to the *existing* [resultant competence reference](competences/system-semantic-kernel-paper/references/ASSONANT_RESULTANT.md#premesse-osservazioni-e-identificazione-delle-regole--22-ottobre-2026). The latest cross-reading sharpens the distinction among a counterfactual input, a passively observed additional event, an authorized intervention and a different representation of the same evidence; it also supplies a finite example of two rule descriptions yielding identical traces under all declared inputs. That example is a limited mathematical equivalence, not a claim about hidden AI cognition or a demand to run tests whenever the receiver is uncertain. The precise source scope, proofs and finite observations stay with the supplement and its guide.
