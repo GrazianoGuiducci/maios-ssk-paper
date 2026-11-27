@@ -1,5 +1,9 @@
 # Public source map
 
+## Generative expansion in operational domains — 27 November 2026
+
+- [Generative expansion in operational domains](GENERATIVE_EXPANSION_IN_OPERATIONAL_DOMAINS_2026_11_27.md) — attributed authorial source, conceptual development of the autological core, reciprocal domain/system formation, and bounded documentary case of correction to competence participation. Connects semantic persistence to the expansion of reachable operative potential; distinguishes design, source correction and later exercise. Open contribution, no integration into stable 0.12 or candidate 0.13.
+
 ## Semantic persistence and atemporal competence — 27 November 2026
 
 - [Semantic persistence in the continuum and atemporality of competences](SEMANTIC_PERSISTENCE_AND_ATEMPORAL_COMPETENCE_2026_11_27.md) — attributed operator source and ChatGPT contribution: competence as formalized experience; semantic pertinence rather than elapsed time or use frequency; reachable potential distinct from active context. Extends the rationale of stable 0.12 §§3.4–3.5 and 4, without changing stable 0.12 or candidate 0.13. Open conceptual contribution, not a performance claim.
