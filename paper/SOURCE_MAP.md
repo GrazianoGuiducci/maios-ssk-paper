@@ -1,5 +1,9 @@
 # Public source map
 
+## Semantic persistence and atemporal competence — 27 November 2026
+
+- [Semantic persistence in the continuum and atemporality of competences](SEMANTIC_PERSISTENCE_AND_ATEMPORAL_COMPETENCE_2026_11_27.md) — attributed operator source and ChatGPT contribution: competence as formalized experience; semantic pertinence rather than elapsed time or use frequency; reachable potential distinct from active context. Extends the rationale of stable 0.12 §§3.4–3.5 and 4, without changing stable 0.12 or candidate 0.13. Open conceptual contribution, not a performance claim.
+
 ## Constructive human–AI design source — 20 October 2026
 
 - [Semantic kernel as a system for building through a shared conceptual design](KERNEL_AS_CONSTRUCTION_AND_SHARED_CONCEPTUAL_DESIGN_2026_10_20.md) — latest direct operator formulation preserved exactly, with a separate earlier Editoriali variant distinguished; bounded scientific reading in candidate 0.13, Abstract, §§2.1/5.3 and claim ledger. An application is a possible resultant rather than an exhaustive identity of the kernel. No claim of an installed shared-design mechanism or published communication.
