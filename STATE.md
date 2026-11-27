@@ -53,6 +53,10 @@ public_social_field:
 programme_relation: upstream source/representation owner for current ChatGPT Kernel evolution; not runtime controller
 ```
 
+## Open contribution — generative expansion in operational domains, 27 November 2026
+
+The [generative expansion note](paper/GENERATIVE_EXPANSION_IN_OPERATIONAL_DOMAINS_2026_11_27.md) preserves the operator's selection and a bounded ChatGPT/MetaMaker documentary case. It develops the reciprocal relation between a domain's work and the system's generative potential: situated capacity formation can also change how the system recognizes, organizes and forms capabilities across domains. It connects §§3–5, particularly §4, with the same-day semantic persistence contribution. Source corrections were verified in the operating owner; subsequent non-identical exercise and independent validation remain open. No private operational materials, manuscript promotion, runtime or academic publication effect. Stable 0.12 and candidate 0.13 remain unchanged.
+
 ## Open contribution — semantic persistence, 27 November 2026
 
 The [semantic persistence and atemporal competence note](paper/SEMANTIC_PERSISTENCE_AND_ATEMPORAL_COMPETENCE_2026_11_27.md) preserves the operator's direct source and ChatGPT's situated contribution. It qualifies the choice of semantic logic as persistence in the continuum: formalized experience remains reachable independently of elapsed time or frequency of use, while present pertinence determines participation. It extends the rationale of §§3.4–3.5 and 4, distinguishing carrier, semantic potential, active context and exercised continuity. The source map and Paper working guide make the contribution reachable. It is not yet integrated into stable 0.12 or candidate 0.13; no publication, runtime or empirical validation effect is selected.
