@@ -22,6 +22,10 @@ operating kernel as the theory itself.
 > competence and Editoriali conduct continuing revision. See
 > [STATE.md](STATE.md) for publication and review metadata.
 
+## Latest integration candidate — 0.14 (3 December 2026)
+
+[Read the complete 0.14 candidate](paper/SYSTEM_SEMANTIC_KERNEL_SSK_WORKING_PAPER_0_14_CANDIDATE.md). The new integrated argument develops semantic persistence, logical transcendence across forms, the generative conditions of knowing, competence formation and the reciprocal formation of Paper and kernel. The stable body remains 0.12, and candidate 0.13 is preserved. See [STATE.md](STATE.md) and the [source map](paper/SOURCE_MAP.md) for precise status and provenance.
+
 ## D-ND research return — 20 October 2026
 
 [Relational continuity and representational sufficiency](paper/DND_RELATIONAL_CONTINUITY_AND_REPRESENTATIONAL_SUFFICIENCY_2026_10_20.md) develops a precise question already present in SSK: what must remain distinguishable for a result to support its selected continuation? It contains a bounded quotient proposition, the two-support example, and a source-attribution case. [Executable finite checks](paper/checks/verifica_quoziente_continuazioni.py) and their [recorded output](paper/checks/risultati_quoziente_continuazioni.json) accompany the mathematical examples.
