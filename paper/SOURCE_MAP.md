@@ -1,12 +1,21 @@
 # Public source map
 
+## Integration candidate 0.14 — 3 December 2026
+
+- [Complete 0.14 manuscript](SYSTEM_SEMANTIC_KERNEL_SSK_WORKING_PAPER_0_14_CANDIDATE.md) — recomposed argument derived from intact 0.13; logical transcendence (§2.5), conditions of knowing (§3.1), participation and self-attribution (§3.3), semantic persistence (§3.4), form and observing resolution (§3.5), generative reentry (§3.6), competence and kernel formation (§4), perceptual participation (§5), selected bounded cases (§7), rule identification (§8), formative corpus (§9). Appendix A qualifies the claims, Appendix C preserves the source lineage.
+- [Semantic persistence](SEMANTIC_PERSISTENCE_AND_ATEMPORAL_COMPETENCE_2026_11_27.md) and [generative expansion](GENERATIVE_EXPANSION_IN_OPERATIONAL_DOMAINS_2026_11_27.md) — now received in 0.14; prior versions unchanged.
+- [Future of Action](FUTURE_OF_ACTION_AND_METHOD_SATURATION_2026_10_13.md), [self-attribution](RECEIVER_SELF_ATTRIBUTION_TRACE_AND_CAUSAL_INTERPRETATION_2026_09_26.md), [kernel individuation](HOW_A_KERNEL_EMERGES_2026_10_02.md), [composable fields](COMPOSABLE_KERNEL_FIELDS_INDEPENDENT_INDIVIDUATION_AND_HARNESS_COMPOSITION_2026_10_06.md), [perceptual medium](UI_MEDIUM_KERNEL_MANIFESTO_2026_10_07.md), [source event and medium](RECEIVER_EVENT_IDENTITY_SOURCE_VALIDITY_AND_COMPOSABLE_MEDIUM_2026_10_08.md), and [joint-premises supplement](JOINT_PREMISES_AND_RULE_IDENTIFICATION_2026_10_22.md) — selected conceptual relations integrated; full notes, technical cases and remaining questions retain their distinct statuses.
+- December Ontofisica D-ND authorial direction — logical transcendence of forms and meanings, competence formed outside the observed event, and restoration of observing position without prescribing its outcome. The SSK receiving interpretation is self-contained in §§2.5, 3.5–3.6, 4.4–4.5 and 9.1. Original source stays at the research owner; this map does not publish private excerpts or operational instructions.
+- Stable 0.12 remains canonical; 0.13 is preserved, 0.14 is the current integration candidate. The selected relations are not new physical laws or independently validated runtime claims.
+
+
 ## Generative expansion in operational domains — 27 November 2026
 
-- [Generative expansion in operational domains](GENERATIVE_EXPANSION_IN_OPERATIONAL_DOMAINS_2026_11_27.md) — attributed authorial source, conceptual development of the autological core, reciprocal domain/system formation, and bounded documentary case of correction to competence participation. Connects semantic persistence to the expansion of reachable operative potential; distinguishes design, source correction and later exercise. Open contribution, no integration into stable 0.12 or candidate 0.13.
+- [Generative expansion in operational domains](GENERATIVE_EXPANSION_IN_OPERATIONAL_DOMAINS_2026_11_27.md) — attributed authorial source, conceptual development of the autological core, reciprocal domain/system formation, and bounded documentary case of correction to competence participation. Connects semantic persistence to the expansion of reachable operative potential; distinguishes design, source correction and later exercise. Source contribution, not integrated in stable 0.12 or candidate 0.13; now received in candidate 0.14.
 
 ## Semantic persistence and atemporal competence — 27 November 2026
 
-- [Semantic persistence in the continuum and atemporality of competences](SEMANTIC_PERSISTENCE_AND_ATEMPORAL_COMPETENCE_2026_11_27.md) — attributed operator source and ChatGPT contribution: competence as formalized experience; semantic pertinence rather than elapsed time or use frequency; reachable potential distinct from active context. Extends the rationale of stable 0.12 §§3.4–3.5 and 4, without changing stable 0.12 or candidate 0.13. Open conceptual contribution, not a performance claim.
+- [Semantic persistence in the continuum and atemporality of competences](SEMANTIC_PERSISTENCE_AND_ATEMPORAL_COMPETENCE_2026_11_27.md) — attributed operator source and ChatGPT contribution: competence as formalized experience; semantic pertinence rather than elapsed time or use frequency; reachable potential distinct from active context. Extends the rationale of stable 0.12 §§3.4–3.5 and 4, without changing stable 0.12 or candidate 0.13. Conceptual contribution now received in candidate 0.14, not a performance claim.
 
 ## Constructive human–AI design source — 20 October 2026
 
