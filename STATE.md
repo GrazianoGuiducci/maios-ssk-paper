@@ -1,6 +1,6 @@
 # SSK Paper State
 
-updated: 2026-10-22
+updated: 2026-12-03
 repository: `GrazianoGuiducci/maios-ssk-paper`
 canonical_branch: `main`
 
@@ -9,6 +9,9 @@ repository_role: public academic working-paper corpus
 research_object: System Semantic Kernel (SSK)
 current_manuscript: paper/SYSTEM_SEMANTIC_KERNEL_SSK_WORKING_PAPER_0_12.md
 working_version: 0.12
+latest_integration_candidate: paper/SYSTEM_SEMANTIC_KERNEL_SSK_WORKING_PAPER_0_14_CANDIDATE.md
+candidate_version: 0.14
+candidate_status: authored and source-reconciled integration candidate; stable selection not performed
 integrated_developments:
   - paper/SEMANTIC_CORE_SITUATED_INCARNATION_AND_MULTIMODAL_FIELD_2026_09_16.md
   - paper/INTEGRATIVE_CONTRACTION_AND_MORPHOGENETIC_FIELD_2026_09_17.md
@@ -53,13 +56,21 @@ public_social_field:
 programme_relation: upstream source/representation owner for current ChatGPT Kernel evolution; not runtime controller
 ```
 
-## Open contribution — generative expansion in operational domains, 27 November 2026
+## Integration candidate 0.14 — 3 December 2026
 
-The [generative expansion note](paper/GENERATIVE_EXPANSION_IN_OPERATIONAL_DOMAINS_2026_11_27.md) preserves the operator's selection and a bounded ChatGPT/MetaMaker documentary case. It develops the reciprocal relation between a domain's work and the system's generative potential: situated capacity formation can also change how the system recognizes, organizes and forms capabilities across domains. It connects §§3–5, particularly §4, with the same-day semantic persistence contribution. Source corrections were verified in the operating owner; subsequent non-identical exercise and independent validation remain open. No private operational materials, manuscript promotion, runtime or academic publication effect. Stable 0.12 and candidate 0.13 remain unchanged.
+The operator selects forming the next SSK version after the December D-ND inquiry. [Candidate 0.14](paper/SYSTEM_SEMANTIC_KERNEL_SSK_WORKING_PAPER_0_14_CANDIDATE.md) is the new complete integration manuscript, derived from the intact 0.13 candidate. Its abstract, main argument and conclusion are recomposed around semantic persistence, conditions of knowing, logical transcendence and generative mediation, the re-formation of observing position, domain expansion and reciprocal Paper/Kernel formation.
 
-## Open contribution — semantic persistence, 27 November 2026
+The two 27 November contributions now participate in 0.14. Selected relations from Future of Action, receiver self-attribution, kernel individuation, composable fields, the perceptual-medium manifesto, receiver event identity/source validity and the 22 October rule-identification supplement are integrated at their causal seats; their fuller research notes and unresolved architectures remain separately reachable. The source map and Appendix C identify the receiving relations. The December authorial research source remains with its original owner; no raw private source, internal operational record or controller data is imported. The claim ledger includes the new conceptual relations and separately qualified existing cases. No new empirical result or evidence of assimilation is asserted.
 
-The [semantic persistence and atemporal competence note](paper/SEMANTIC_PERSISTENCE_AND_ATEMPORAL_COMPETENCE_2026_11_27.md) preserves the operator's direct source and ChatGPT's situated contribution. It qualifies the choice of semantic logic as persistence in the continuum: formalized experience remains reachable independently of elapsed time or frequency of use, while present pertinence determines participation. It extends the rationale of §§3.4–3.5 and 4, distinguishing carrier, semantic potential, active context and exercised continuity. The source map and Paper working guide make the contribution reachable. It is not yet integrated into stable 0.12 or candidate 0.13; no publication, runtime or empirical validation effect is selected.
+**State:** 0.14 is the latest authored candidate; stable 0.12 remains the selected canonical working body and 0.13 its preserved candidate predecessor. [Formation commit](https://github.com/GrazianoGuiducci/maios-ssk-paper/commit/dabe60741ab0a9e954106e7011d09ff6887e2ad1). The operator's selection to form the version is distinct from stable promotion, independent review, academic publication, DOI, product/runtime projection or website publication. Existing derivative forms remain bound to their actual source revision.
+
+## Source contribution — generative expansion in operational domains, 27 November 2026
+
+The [generative expansion note](paper/GENERATIVE_EXPANSION_IN_OPERATIONAL_DOMAINS_2026_11_27.md) preserves the operator's selection and a bounded ChatGPT/MetaMaker documentary case. It develops the reciprocal relation between a domain's work and the system's generative potential: situated capacity formation can also change how the system recognizes, organizes and forms capabilities across domains. It connects §§3–5, particularly §4, with the same-day semantic persistence contribution. Source corrections were verified in the operating owner; subsequent non-identical exercise and independent validation remain open. No private operational materials, manuscript promotion, runtime or academic publication effect. Stable 0.12 and candidate 0.13 remain unchanged; the conceptual relation and bounded documentary case are received in candidate 0.14.
+
+## Source contribution — semantic persistence, 27 November 2026
+
+The [semantic persistence and atemporal competence note](paper/SEMANTIC_PERSISTENCE_AND_ATEMPORAL_COMPETENCE_2026_11_27.md) preserves the operator's direct source and ChatGPT's situated contribution. It qualifies the choice of semantic logic as persistence in the continuum: formalized experience remains reachable independently of elapsed time or frequency of use, while present pertinence determines participation. It extends the rationale of §§3.4–3.5 and 4, distinguishing carrier, semantic potential, active context and exercised continuity. The source map and Paper working guide make the contribution reachable. It remains outside stable 0.12 and candidate 0.13; the semantic persistence relation is now integrated in candidate 0.14. No publication, runtime or empirical validation effect is selected.
 
 ## Bounded D-ND orientation supplement — 22 October 2026
 
