@@ -23,6 +23,10 @@ Read only the depth required by the selected work:
    or producing a faithful derivative.
 5. `genealogy/` only when a current relation requires its predecessor.
 
+### Integration candidate 0.14 — 3 December 2026
+
+For work on the new argument, reach [candidate 0.14](paper/SYSTEM_SEMANTIC_KERNEL_SSK_WORKING_PAPER_0_14_CANDIDATE.md) and its source formation and claim ledger, with the current working guide. The selected relations concerning semantic persistence, logical transcendence, formation of knowing, awareness reentry and generative expansion now participate in the manuscript. The Paper can form understanding that returns to the kernel; it is not a runtime controller. Preserve the 0.12 canonical stable selection, the intact 0.13 predecessor and the source-specific scope of the open research notes. A later receiver must actually comprehend and exercise the relation; a new manuscript does not install it or authorize another effect.
+
 ### Bounded D-ND learning for orientation — 22 October 2026
 
 When an inference's conditions or an observed result's explanation are in doubt,
