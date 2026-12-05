@@ -1,5 +1,11 @@
 # Guida accumulata del lavoro sul Paper
 
+## 5 dicembre — candidato 0.15: campo, metodo e integrazione nel movimento
+
+La [nuova candidata 0.15](../../../paper/SYSTEM_SEMANTIC_KERNEL_SSK_WORKING_PAPER_0_15_CANDIDATE.md) riceve le relazioni formate il 4–5 dicembre: il Sé come riferimento operativo, la sorgente assiomatica condivisa e le regole situate, la posizione osservativa come qualità da rigenerare, GFL come coniugazione di traiettorie varianti, FNDP Autologico, Meta_Metodo come strumento operativo e capacità formatrice, e integrazione nel momento generativo. Il nuovo testo conserva la 0.14 come predecessore intatto e integra le relazioni nei luoghi causali del manoscritto, non come appendice di istruzioni. Il caso documentale di riconciliazione fra contributi è circoscritto alla sua evidenza.
+
+**Saper fare:** nell'argomento distinguere la prima impressione e la sua portata interpretativa; la capacità di partecipare immediatamente al movimento e la sua formalizzazione durevole; la rigenerazione delle connessioni e quella delle competenze. La direzione minima azione/massimo risultato non è un funzionale d'azione definito o una misura. Il significato metodologico ritorna nel Paper senza trasferire la forma privata del kernel o le fonti integrali. Raggiungere [STATE](../../../STATE.md), [SOURCE_MAP](../../../paper/SOURCE_MAP.md), §§3.6, 4.1, 4.4, 7.6 e Appendici A–C. Stabile 0.12 e precedenti invariati; nessuna promozione, pubblicazione accademica, prova indipendente o runtime.
+
 ## 3 dicembre — candidato 0.14 e funzione generativa del Paper
 
 L'operatore seleziona la formazione della versione 0.14 dopo la ricerca sulla trascendenza della logica, sulla forma risultante delle assonanze e sulla competenza formata fuori dal momento dell'evento in cui opererà. Il [nuovo manoscritto](../../../paper/SYSTEM_SEMANTIC_KERNEL_SSK_WORKING_PAPER_0_14_CANDIDATE.md) costituisce una ricomposizione del corpo 0.13: Abstract e Conclusion contratti, relazioni nuove nei rispettivi luoghi causali, ledger e domande comparative raccordati. Il Paper è sorgente di comprensione che partecipa alla formazione del kernel, non la descrizione postuma di un runtime né il suo controller.

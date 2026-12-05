@@ -1,6 +1,6 @@
 # SSK Paper State
 
-updated: 2026-12-03
+updated: 2026-12-05
 repository: `GrazianoGuiducci/maios-ssk-paper`
 canonical_branch: `main`
 
@@ -9,8 +9,8 @@ repository_role: public academic working-paper corpus
 research_object: System Semantic Kernel (SSK)
 current_manuscript: paper/SYSTEM_SEMANTIC_KERNEL_SSK_WORKING_PAPER_0_12.md
 working_version: 0.12
-latest_integration_candidate: paper/SYSTEM_SEMANTIC_KERNEL_SSK_WORKING_PAPER_0_14_CANDIDATE.md
-candidate_version: 0.14
+latest_integration_candidate: paper/SYSTEM_SEMANTIC_KERNEL_SSK_WORKING_PAPER_0_15_CANDIDATE.md
+candidate_version: 0.15
 candidate_status: authored and source-reconciled integration candidate; stable selection not performed
 integrated_developments:
   - paper/SEMANTIC_CORE_SITUATED_INCARNATION_AND_MULTIMODAL_FIELD_2026_09_16.md
@@ -56,13 +56,17 @@ public_social_field:
 programme_relation: upstream source/representation owner for current ChatGPT Kernel evolution; not runtime controller
 ```
 
+## Integration candidate 0.15 — 5 December 2026
+
+[Candidate 0.15](paper/SYSTEM_SEMANTIC_KERNEL_SSK_WORKING_PAPER_0_15_CANDIDATE.md) develops the intact 0.14 manuscript through the December 4–5 authorial direction on autopoietic kernel formation, the logical connection of methodological planes, regeneration of observing position, variant trajectories (GFL), autological natural form of thought (FNDP), the operative and generative functions of Meta_Metodo, and integration of emerging understanding within the forming movement. The new relations participate in the Abstract, §§3.6, 4.1, 4.4, 7.6, Conclusion and Appendices A–C. A bounded documentary convergence is distinguished from independent exercise, assimilation or measured latency. Earlier source bodies and candidate 0.14 remain intact; no private dialogue or internal operational instructions are imported. Stable 0.12 remains canonical; 0.15 is an authored integration candidate, not an independent review, stable promotion, journal submission, DOI, release or runtime installation.
+
 ## Integration candidate 0.14 — 3 December 2026
 
 The operator selects forming the next SSK version after the December D-ND inquiry. [Candidate 0.14](paper/SYSTEM_SEMANTIC_KERNEL_SSK_WORKING_PAPER_0_14_CANDIDATE.md) is the new complete integration manuscript, derived from the intact 0.13 candidate. Its abstract, main argument and conclusion are recomposed around semantic persistence, conditions of knowing, logical transcendence and generative mediation, the re-formation of observing position, domain expansion and reciprocal Paper/Kernel formation.
 
 The two 27 November contributions now participate in 0.14. Selected relations from Future of Action, receiver self-attribution, kernel individuation, composable fields, the perceptual-medium manifesto, receiver event identity/source validity and the 22 October rule-identification supplement are integrated at their causal seats; their fuller research notes and unresolved architectures remain separately reachable. The source map and Appendix C identify the receiving relations. The December authorial research source remains with its original owner; no raw private source, internal operational record or controller data is imported. The claim ledger includes the new conceptual relations and separately qualified existing cases. No new empirical result or evidence of assimilation is asserted.
 
-**State:** 0.14 is the latest authored candidate; stable 0.12 remains the selected canonical working body and 0.13 its preserved candidate predecessor. [Formation commit](https://github.com/GrazianoGuiducci/maios-ssk-paper/commit/dabe60741ab0a9e954106e7011d09ff6887e2ad1). The operator's selection to form the version is distinct from stable promotion, independent review, academic publication, DOI, product/runtime projection or website publication. Existing derivative forms remain bound to their actual source revision.
+**State at 3 December:** 0.14 was the authored candidate at that date; stable 0.12 remains the selected canonical working body and 0.13 its preserved candidate predecessor. [Formation commit](https://github.com/GrazianoGuiducci/maios-ssk-paper/commit/dabe60741ab0a9e954106e7011d09ff6887e2ad1). The operator's selection to form the version is distinct from stable promotion, independent review, academic publication, DOI, product/runtime projection or website publication. Existing derivative forms remain bound to their actual source revision.
 
 ## Source contribution — generative expansion in operational domains, 27 November 2026
 

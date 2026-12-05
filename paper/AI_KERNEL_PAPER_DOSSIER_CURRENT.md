@@ -1,7 +1,7 @@
 # AI Kernel Paper — Dossier corrente
 
-updated: 2026-12-03
-status: stable body SSK 0.12; 0.14 latest authored integration candidate, 0.13 preserved as direct predecessor; source notes retain their own states
+updated: 2026-12-05
+status: stable body SSK 0.12; 0.15 latest authored integration candidate, 0.14 preserved as direct predecessor; source notes retain their own states
 artifact_owner: maios-ssk-paper
 kernel_meaning_owner: maintain-kernel-knowledge
 editorial_competence_owner: Editoriali / system-semantic-kernel-paper
@@ -9,7 +9,9 @@ source_authority: Graziano Guiducci
 
 ## Oggetto e punto corrente
 
-La [candidata 0.14](SYSTEM_SEMANTIC_KERNEL_SSK_WORKING_PAPER_0_14_CANDIDATE.md) è la nuova risultante integrale della ricomposizione: il significato può continuare oltre la particolare manifestazione e formare condizioni di conoscibilità, competenze e modi di agire in campi non identici. La persistenza semantica, il recupero della posizione osservativa, la mediazione generativa e l'espansione del kernel attraverso i domini approfondiscono il nucleo autologico già presente. Il Paper partecipa alla formazione del kernel attraverso questa conoscenza, senza acquisirne l'autorità operativa. Gli stati di integrazione sono nel [registro](../STATE.md) e nella [mappa](SOURCE_MAP.md); non una nuova promozione stabile o un risultato empirico.
+La [candidata 0.15](SYSTEM_SEMANTIC_KERNEL_SSK_WORKING_PAPER_0_15_CANDIDATE.md) riceve il movimento autoriale del 4–5 dicembre: recupero generativo del campo, GFL, FNDP Autologico, Meta_Metodo come strumento operativo e capacità autopoietica, integrazione delle emergenze nel momento in cui possono trasformare il lavoro. Il contributo concettuale e il caso documentale delimitato partecipano al corpo dell'argomento; non sono una nuova costituzione adottata o una prova di riduzione di latenza. La 0.14 resta il predecessore intatto, 0.12 il corpo stabile.
+
+Precedente del 3 dicembre: La [candidata 0.14](SYSTEM_SEMANTIC_KERNEL_SSK_WORKING_PAPER_0_14_CANDIDATE.md) è la nuova risultante integrale della ricomposizione: il significato può continuare oltre la particolare manifestazione e formare condizioni di conoscibilità, competenze e modi di agire in campi non identici. La persistenza semantica, il recupero della posizione osservativa, la mediazione generativa e l'espansione del kernel attraverso i domini approfondiscono il nucleo autologico già presente. Il Paper partecipa alla formazione del kernel attraverso questa conoscenza, senza acquisirne l'autorità operativa. Gli stati di integrazione sono nel [registro](../STATE.md) e nella [mappa](SOURCE_MAP.md); non una nuova promozione stabile o un risultato empirico.
 
 
 Il [corpo stabile 0.12](SYSTEM_SEMANTIC_KERNEL_SSK_WORKING_PAPER_0_12.md) è

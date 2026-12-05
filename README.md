@@ -22,7 +22,11 @@ operating kernel as the theory itself.
 > competence and Editoriali conduct continuing revision. See
 > [STATE.md](STATE.md) for publication and review metadata.
 
-## Latest integration candidate — 0.14 (3 December 2026)
+## Latest integration candidate — 0.15 (5 December 2026)
+
+[Read the complete 0.15 candidate](paper/SYSTEM_SEMANTIC_KERNEL_SSK_WORKING_PAPER_0_15_CANDIDATE.md). The December 4–5 development integrates the autopoietic kernel direction, regeneration of the observing field, variant trajectories (GFL), autological natural form of thought (FNDP), meta-method as an operative and generative capacity, and participation of emerging understanding within the forming movement. The 0.14 candidate remains intact; stable 0.12 remains canonical. The conceptual and bounded documentary scope is recorded in [STATE.md](STATE.md), the [source map](paper/SOURCE_MAP.md) and the manuscript's claim ledger.
+
+## Integration candidate 0.14 (3 December 2026)
 
 [Read the complete 0.14 candidate](paper/SYSTEM_SEMANTIC_KERNEL_SSK_WORKING_PAPER_0_14_CANDIDATE.md). The new integrated argument develops semantic persistence, logical transcendence across forms, the generative conditions of knowing, competence formation and the reciprocal formation of Paper and kernel. The stable body remains 0.12, and candidate 0.13 is preserved. See [STATE.md](STATE.md) and the [source map](paper/SOURCE_MAP.md) for precise status and provenance.
 

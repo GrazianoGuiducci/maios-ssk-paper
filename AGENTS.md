@@ -23,6 +23,10 @@ Read only the depth required by the selected work:
    or producing a faithful derivative.
 5. `genealogy/` only when a current relation requires its predecessor.
 
+### Integration candidate 0.15 — 5 December 2026
+
+For work on the latest argument, reach [candidate 0.15](paper/SYSTEM_SEMANTIC_KERNEL_SSK_WORKING_PAPER_0_15_CANDIDATE.md), its claim ledger and source formation, [STATE](STATE.md) and the working guide. The December 4–5 authorial developments on observing-field regeneration, variant trajectories, autological meta-method and integration during formation now participate in the argument. Preserve 0.14 as the intact direct predecessor and stable 0.12 as canonical. Do not equate an emerging insight with its interpretation, or repository reconciliation with independent assimilation or performance evidence. The Paper and private operating owners remain distinct.
+
 ### Integration candidate 0.14 — 3 December 2026
 
 For work on the new argument, reach [candidate 0.14](paper/SYSTEM_SEMANTIC_KERNEL_SSK_WORKING_PAPER_0_14_CANDIDATE.md) and its source formation and claim ledger, with the current working guide. The selected relations concerning semantic persistence, logical transcendence, formation of knowing, awareness reentry and generative expansion now participate in the manuscript. The Paper can form understanding that returns to the kernel; it is not a runtime controller. Preserve the 0.12 canonical stable selection, the intact 0.13 predecessor and the source-specific scope of the open research notes. A later receiver must actually comprehend and exercise the relation; a new manuscript does not install it or authorize another effect.

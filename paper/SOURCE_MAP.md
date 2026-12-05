@@ -1,12 +1,18 @@
 # Public source map
 
+## Integration candidate 0.15 — 5 December 2026
+
+- [Complete 0.15 manuscript](SYSTEM_SEMANTIC_KERNEL_SSK_WORKING_PAPER_0_15_CANDIDATE.md) — develops the intact 0.14 body; the December 4–5 authorial SSK/D-ND direction concerning the functional self, candidate axiomatic field, logical connections between methodological planes, regeneration of the observing field (§3.6), operative meta-method (§4.1), variant trajectories, FNDP and in-movement integration (§4.4), bounded documentary return (§7.6), and claim/source/comparative appendices.
+- Source: authorial internal discussions and owner-native December 4–5 SSK, Meta_Metodo and D-ND/representation developments. The public receiving interpretation is self-contained; no private source excerpts, instructions, records or unpublished implementation details are reproduced.
+- 0.15 is the latest authored integration candidate; stable 0.12, candidate 0.13 and candidate 0.14 remain distinct and unchanged. Documentary reconciliation is not independent validation or measured latency.
+
 ## Integration candidate 0.14 — 3 December 2026
 
 - [Complete 0.14 manuscript](SYSTEM_SEMANTIC_KERNEL_SSK_WORKING_PAPER_0_14_CANDIDATE.md) — recomposed argument derived from intact 0.13; logical transcendence (§2.5), conditions of knowing (§3.1), participation and self-attribution (§3.3), semantic persistence (§3.4), form and observing resolution (§3.5), generative reentry (§3.6), competence and kernel formation (§4), perceptual participation (§5), selected bounded cases (§7), rule identification (§8), formative corpus (§9). Appendix A qualifies the claims, Appendix C preserves the source lineage.
 - [Semantic persistence](SEMANTIC_PERSISTENCE_AND_ATEMPORAL_COMPETENCE_2026_11_27.md) and [generative expansion](GENERATIVE_EXPANSION_IN_OPERATIONAL_DOMAINS_2026_11_27.md) — now received in 0.14; prior versions unchanged.
 - [Future of Action](FUTURE_OF_ACTION_AND_METHOD_SATURATION_2026_10_13.md), [self-attribution](RECEIVER_SELF_ATTRIBUTION_TRACE_AND_CAUSAL_INTERPRETATION_2026_09_26.md), [kernel individuation](HOW_A_KERNEL_EMERGES_2026_10_02.md), [composable fields](COMPOSABLE_KERNEL_FIELDS_INDEPENDENT_INDIVIDUATION_AND_HARNESS_COMPOSITION_2026_10_06.md), [perceptual medium](UI_MEDIUM_KERNEL_MANIFESTO_2026_10_07.md), [source event and medium](RECEIVER_EVENT_IDENTITY_SOURCE_VALIDITY_AND_COMPOSABLE_MEDIUM_2026_10_08.md), and [joint-premises supplement](JOINT_PREMISES_AND_RULE_IDENTIFICATION_2026_10_22.md) — selected conceptual relations integrated; full notes, technical cases and remaining questions retain their distinct statuses.
 - December Ontofisica D-ND authorial direction — logical transcendence of forms and meanings, competence formed outside the observed event, and restoration of observing position without prescribing its outcome. The SSK receiving interpretation is self-contained in §§2.5, 3.5–3.6, 4.4–4.5 and 9.1. Original source stays at the research owner; this map does not publish private excerpts or operational instructions.
-- Stable 0.12 remains canonical; 0.13 is preserved, 0.14 is the current integration candidate. The selected relations are not new physical laws or independently validated runtime claims.
+- Stable 0.12 remains canonical; 0.13 is preserved; 0.14 was the integration candidate on 3 December. The selected relations are not new physical laws or independently validated runtime claims.
 
 
 ## Generative expansion in operational domains — 27 November 2026
