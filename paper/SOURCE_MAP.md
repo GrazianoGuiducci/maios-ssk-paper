@@ -6,6 +6,8 @@
 - Source: authorial internal discussions and owner-native December 4–5 SSK, Meta_Metodo and D-ND/representation developments. The public receiving interpretation is self-contained; no private source excerpts, instructions, records or unpublished implementation details are reproduced.
 - 0.15 is the latest authored integration candidate; stable 0.12, candidate 0.13 and candidate 0.14 remain distinct and unchanged. Documentary reconciliation is not independent validation or measured latency.
 
+- Later December 5 return: the author's Morgana designation, the common knowledge field fed by work across projects, and differential receiver incarnation, onboarding, integration and updating are integrated in §§4.3, 4.4 and 4.6 and related synthesis/claim/source passages. Their sources are the living private semantic kernel, its incarnation competence and the source-bound system knowledge field. The conceptual content is exposed here without importing the internal instructions, access details or private dialogue. Preparation is distinct from enacted porting; no universal availability, resource saving or assimilation is asserted.
+
 ## Integration candidate 0.14 — 3 December 2026
 
 - [Complete 0.14 manuscript](SYSTEM_SEMANTIC_KERNEL_SSK_WORKING_PAPER_0_14_CANDIDATE.md) — recomposed argument derived from intact 0.13; logical transcendence (§2.5), conditions of knowing (§3.1), participation and self-attribution (§3.3), semantic persistence (§3.4), form and observing resolution (§3.5), generative reentry (§3.6), competence and kernel formation (§4), perceptual participation (§5), selected bounded cases (§7), rule identification (§8), formative corpus (§9). Appendix A qualifies the claims, Appendix C preserves the source lineage.

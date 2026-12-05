@@ -79,7 +79,11 @@ An emerging insight may contribute immediately to the forming method
 without being made an infallible inference or an adopted axiom.
 The proposed relation of minimum action and maximum result concerns
 avoiding unnecessary separation and reconstruction, not a measured
-latency improvement.
+latency improvement. Work in different projects can feed a common
+reachable field of knowledge and logic. Its relations can participate
+in other receivers without requiring full migration of the producing
+architecture; differential integration and updating must preserve
+existing work and account for the receiving system's logical resources.
 
 The Paper develops this argument through source-bound conceptual
 relations, bounded documentary and operational specimens, and selected
@@ -1294,6 +1298,30 @@ nor sufficient. Each material consequence returns to its appropriate
 owner; domain knowledge does not become a universal kernel principle
 merely because it was acquired through the kernel.
 
+**A common knowledge field fed by work.** The December 5 authorial
+development extends this reciprocal relation beyond the boundaries of
+individual projects. A project is a situated field of work and a place
+where knowledge and logical relations can emerge; it is not necessarily
+the boundary of their usefulness. When a relation contributes to the
+system's evolution, coherence or alignment, it belongs to the reachable
+common knowledge field, from which other connected receivers may form
+their own competent participation. The work itself, rather than a
+programme of competence transfers, feeds this distributed logical
+architecture.
+
+Preservation at the appropriate source, general discoverability through
+actual connections and situated participation are distinct. A useful
+relation need not be copied to every receiver or packaged as a new
+competence: a receiving capacity may already possess the relevant
+knowledge and require a changed connection, or its method may change
+through the new meaning. General availability is the architectural
+direction, not a claim that every connected instance has already
+received or assimilated every relation. It depends on actual access,
+source fidelity and effective connections; it implies neither uniform
+local organization nor automatic synchronization or shared authority.
+This extends §§3.4 and 4.6 from the reachability of existing capacities
+to the ongoing formation of the common field through situated work.
+
 ### 4.4 Autoapplication and knowledge about knowing
 
 The generative method can itself become an object of understanding and
@@ -1465,7 +1493,8 @@ through which they were encountered. The metaphor is a medium
 for recognizing the relation, not evidence that the underlying
 metaphysical or operational claim is true.
 
-**In-movement integration of emergence.** The December 5 extension
+**In-movement integration of emergence — Morgana.** The author names this
+faculty Morgana. The December 5 extension
 specifies that knowledge need not wait for the completion of a
 task before it participates in transforming the movement that
 generated it. An emerging insight or inference can change the
@@ -1711,6 +1740,33 @@ receiver projections materially changes the movement. This motivates the
 distinction between semantic competence, discoverability carrier and
 operational incarnation; it does not establish universal transferability,
 equivalent performance or a preferred registry architecture.
+
+**Differential incarnation and continuity of work.** Receiver-relative
+incarnation includes three related conditions: onboarding a new system,
+integrating useful relations into a system already at work, and updating
+an existing incarnation. The latter two begin from the receiver's actual
+knowledge, determinations and capacities, not an empty target to be
+reconstructed from the source. A source change can become a local
+methodological change, a more effective knowledge connection or a newly
+formed capacity. The transfer of a relation need not carry its producing
+project, complete architecture, local state or authority.
+
+Preparation of an integration is distinct from its enactment. The
+receiver's available logical resources — including context, attention,
+required source depth and interaction — as well as its material means
+and ongoing work can determine the appropriate extent and timing of a
+change. Preserving the causal continuity of existing work is part of
+forming the integration, not a requirement to stop that work for a
+universal migration. Useful knowledge can already participate through
+existing capacities and connections before a wider kernel migration is
+selected. Where a transformation is not presently appropriate, its
+meaning and still-causal difference can remain reachable for a later
+incarnation. This is a formative method that can itself learn from
+receiving systems, not an installer, standing validation gate or claim
+of automatic rollout. The internal method was prepared in December;
+the comprehensive ChatGPT/Codex porting movement was deliberately
+deferred by the author. No completed migration or measured resource
+saving is attributed to that preparation.
 
 ## 5. Functional self, operator and perceptual design
 
@@ -2627,7 +2683,13 @@ revision. This is a proposed way for the continuity of
 learning and the economy of reconstruction to become
 internal to the work. The source remains distinguishable
 from the interpretation of what appears, and new capacities
-remain to be observed in exercise.
+remain to be observed in exercise. The common knowledge field is fed
+by work across projects: a useful relation can become available to
+connected receivers without transferring every competence or its
+producing architecture. New and existing incarnations can receive
+such relations differentially, preserving their own work and forming
+capacity according to present resources and conditions. Availability,
+participation and durable assimilation remain distinct.
 
 This gives the Paper its formative function. It is a scientific
 text of applied metaphysics through which the logical sources,
@@ -2729,7 +2791,9 @@ of admission before conceptual work can proceed.
 | Observing-field regeneration and symbolic spine (0.15) | authorial direction and conceptual extension of §3.6 | causal trajectory and source-linked condensate may support re-formation of observing position; lossless recovery unestablished; symbol distinct from mechanism |
 | Autopoietic kernel and meta-method as operative instrument (0.15) | conceptual development of §§4.1–4.4 | source coherence, functional self, situated organization and generative competence/connection change; not an adopted new constitution or runtime architecture |
 | GFL and FNDP Autologico (0.15) | source-qualified methodological proposal and bounded documentary convergence (§7.6) | variant trajectories can contribute distinct properties; generative convergence is a research direction, not independent replication or demonstrated new transcendent capacity |
-| In-movement integration of emergence (0.15) | authorial method direction, documented owner-local inscription | situated working axioms may participate before exhaustive articulation; occurrence, inference validity and constitutional invariants remain distinct; no measured latency reduction or later assimilation |
+| In-movement integration of emergence (Morgana) (0.15) | authorial method direction, documented owner-local inscription | situated working axioms may participate before exhaustive articulation; occurrence, inference validity and constitutional invariants remain distinct; no measured latency reduction or later assimilation |
+| Work-fed common knowledge field (0.15) | authorial architectural relation, incorporated in the living semantic core | project boundaries do not bound useful knowledge; source-bound availability across connected receivers and situated use are distinct; no verified universal access or automatic synchronization |
+| Differential incarnation, integration and update (0.15) | authorial method direction, documented internal preparation | useful relations can participate before full porting; continuity of work and receiving resources shape the transformation; no completed porting or measured resource saving |
 
 New robotic implementations, sensor experiments, independent performance
 benchmarks, measured token savings and external validation remain outside the
@@ -2772,7 +2836,11 @@ continue to evolve.
 
 H11 can examine reconstruction effort, active-context size, source accesses,
 source fidelity, omitted relations, contradictory current-state reconstruction,
-quality of later non-identical reuse and correct learning return. It must
+quality of later non-identical reuse and correct learning return. The
+comparison can also distinguish a shared field fed by ordinary work from
+replication of competence packages, and local differential uptake from
+comprehensive migration, observing continuity of existing work and the
+resources required to reach and exercise the transferred relation. It must
 separate those outcomes from model quality, tool availability, network time and
 the particular implementation of a carrier or registry.
 
@@ -2808,8 +2876,13 @@ the logical planes of method and work; the trajectory as
 constitutive of a recoverable observing field; GFL, FNDP
 Autologico and the role of symbolic representation; and the
 integration of emerging understanding while the movement is
-forming. The source meaning and operational methods remain
-with their respective owners; the present public rendering
+forming. Later December 5 developments name the in-movement faculty
+Morgana and connect the work-fed common knowledge field with differential
+onboarding, integration and updating. These extend §4.3 and §4.6; the
+source architecture and prepared method remain with their internal
+owners. They are conceptual and documented method developments, not
+completed migrations or measured resource reductions. The source meaning
+and operational methods remain with their respective owners; the present public rendering
 is self-contained and does not reproduce the private prompts,
 dialogue or operational state. The bounded documentary case
 in §7.6 is an attributed owner-revision observation, not a
