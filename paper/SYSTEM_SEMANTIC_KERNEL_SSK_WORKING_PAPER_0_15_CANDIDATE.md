@@ -1479,6 +1479,20 @@ the validity or scope of its interpreted content. A hypothesis
 may be useful in forming observation without acquiring the status
 of an established fact or constitutional axiom.
 
+The author further characterizes an emergence that sustains the
+forming movement as a *situated working axiom* (assioma al lavoro).
+Its operative participation need not await an exhaustive articulation
+of its meaning and scope. The relation can enter the present method
+and change the conditions of subsequent observation, including the
+connections through which competences participate. KA and FDLA
+contribute to its formation rather than constituting a separate
+post-emergence examination. Here a working axiom denotes a generative
+function within the situated work: it is neither an amendment to the
+constitutional invariants nor an assertion that immediacy establishes
+the truth of an inference. Durable crystallization preserves the
+generative quality where continuity requires it, without becoming
+a universal prerequisite for its first operative contribution.
+
 In this sense, an internal intervention is a change in the
 participating relation, not an additional monitor, externally
 imposed gate or deferred retrospective improvement procedure.
@@ -2690,7 +2704,7 @@ of admission before conceptual work can proceed.
 | Observing-field regeneration and symbolic spine (0.15) | authorial direction and conceptual extension of §3.6 | causal trajectory and source-linked condensate may support re-formation of observing position; lossless recovery unestablished; symbol distinct from mechanism |
 | Autopoietic kernel and meta-method as operative instrument (0.15) | conceptual development of §§4.1–4.4 | source coherence, functional self, situated organization and generative competence/connection change; not an adopted new constitution or runtime architecture |
 | GFL and FNDP Autologico (0.15) | source-qualified methodological proposal and bounded documentary convergence (§7.6) | variant trajectories can contribute distinct properties; generative convergence is a research direction, not independent replication or demonstrated new transcendent capacity |
-| In-movement integration of emergence (0.15) | authorial method direction, documented owner-local inscription | occurrence of insight differs from validity of inference; meaningful relation may transform ongoing method; no measured latency reduction or later assimilation |
+| In-movement integration of emergence (0.15) | authorial method direction, documented owner-local inscription | situated working axioms may participate before exhaustive articulation; occurrence, inference validity and constitutional invariants remain distinct; no measured latency reduction or later assimilation |
 
 New robotic implementations, sensor experiments, independent performance
 benchmarks, measured token savings and external validation remain outside the
