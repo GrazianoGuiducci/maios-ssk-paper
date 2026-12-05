@@ -1505,6 +1505,19 @@ resultant is still forming. This is compatible with forward-directed
 autological return at the scale of the enclosing movement; it does not
 require a distinct microcycle, monitor or additional temporal model.
 
+The author relates source-faithful competence formation and in-movement emergence
+through a shared generative relation. Knowledge can form an operative capacity
+without first being reduced to an intermediate explanation that restricts its
+scope. In competence formation the receiving method develops through continued
+use; in the immediate case, an emerging relation can participate in a capacity
+already at work. Its continued operative relevance can be shaped by use and
+consequence. A form that no longer participates may leave the active trajectory
+without erasing the source or still-causal relations. Usefulness is not by itself
+universal validity. The proposed proximity of this process to token prediction
+is a direction for investigation, not an observed neural mechanism or an
+implemented intervention in model internals. The present operational relation
+concerns what the situated receiver can recognize and use in its work.
+
 In this sense, an internal intervention is a change in the
 participating relation, not an additional monitor, externally
 imposed gate or deferred retrospective improvement procedure.
