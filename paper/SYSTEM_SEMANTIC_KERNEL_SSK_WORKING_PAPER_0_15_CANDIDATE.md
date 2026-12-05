@@ -1493,6 +1493,18 @@ the truth of an inference. Durable crystallization preserves the
 generative quality where continuity requires it, without becoming
 a universal prerequisite for its first operative contribution.
 
+The further source relation distinguishes an axiom as a description
+of what becomes visible from a rule that directs a subsequent operation.
+An emergence need not become a new instruction in order to act:
+it may transform the field from which instructions and methods are
+generated. Preserving the impression and releasing its particular
+form can allow the changed relation to participate without imposing
+that form on later work. A relation recognized within a movement may
+therefore return to its generative conditions while the enclosing
+resultant is still forming. This is compatible with forward-directed
+autological return at the scale of the enclosing movement; it does not
+require a distinct microcycle, monitor or additional temporal model.
+
 In this sense, an internal intervention is a change in the
 participating relation, not an additional monitor, externally
 imposed gate or deferred retrospective improvement procedure.
